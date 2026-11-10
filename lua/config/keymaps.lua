@@ -18,6 +18,8 @@ end, { desc = "terminal (cwd)" })
 map("n", "<leader>se", function()
   Snacks.picker.icons()
 end, { desc = "Icons" })
+map("n", "<A-o>", "<cmd>vsplit +Yazi<cr>") --水平分屏打开文件
+map("n", "<A-O>", "<cmd>split +Yazi<cr>") --竖直分屏打开文件
 
 --插入模式
 --可视模式
