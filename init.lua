@@ -16,6 +16,7 @@ vim.opt.rtp:prepend(lazypath)
 
 if vim.tbl_contains(vim.v.argv, "+Man!") then
   -- use neovim as the man pager
+  vim.opt.clipboard = "unnamedplus"
   vim.opt.fillchars = { eob = " " }
   require("config.man")
 else
