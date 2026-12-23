@@ -16,6 +16,8 @@ local function opt()
   return M
 end
 
+---@module "lazy"
+---@type LazySpec
 return {
   {
     "milanglacier/minuet-ai.nvim",
