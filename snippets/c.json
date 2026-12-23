@@ -2,8 +2,8 @@
   "struct": {
     "prefix": "ss",
     "body": [
-      "struct $0 {",
-      "  $1",
+      "struct $1 {",
+      "  $2",
       "};"
     ],
     "description": ""

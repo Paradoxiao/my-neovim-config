@@ -2,6 +2,7 @@
   "sample main": {
     "prefix": "gg",
     "body": [
+      "package main",
       "func main() {",
       "  $1",
       "}"
